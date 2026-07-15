@@ -34,3 +34,4 @@
 /Users/dincer/Desktop/Projects/FileManagementProject/FileManagement.API/obj/Debug/net8.0/FileManagement.Api.pdb
 /Users/dincer/Desktop/Projects/FileManagementProject/FileManagement.API/obj/Debug/net8.0/FileManagement.Api.genruntimeconfig.cache
 /Users/dincer/Desktop/Projects/FileManagementProject/FileManagement.API/obj/Debug/net8.0/ref/FileManagement.Api.dll
+/Users/dincer/Desktop/Projects/FileManagementProject/FileManagement.API/obj/Debug/net8.0/FileManagement.Api.sourcelink.json

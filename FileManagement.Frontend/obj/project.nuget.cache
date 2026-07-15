@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "IyeXjUOH+kk=",
+  "success": true,
+  "projectFilePath": "/Users/dincer/Desktop/Projects/FileManagementProject/FileManagement.Frontend/FileManagement.Frontend.csproj",
+  "expectedPackageFiles": [
+    "/Users/dincer/.nuget/packages/microsoft.netcore.app.ref/8.0.29/microsoft.netcore.app.ref.8.0.29.nupkg.sha512",
+    "/Users/dincer/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.29/microsoft.aspnetcore.app.ref.8.0.29.nupkg.sha512",
+    "/Users/dincer/.nuget/packages/microsoft.netcore.app.host.osx-arm64/8.0.29/microsoft.netcore.app.host.osx-arm64.8.0.29.nupkg.sha512"
+  ],
+  "logs": []
+}

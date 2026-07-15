@@ -33,4 +33,30 @@ public class FilesController : ControllerBase
         return Ok(_service.GetFiles());
     }
 
+    [HttpGet("download/{fileName}")]
+public IActionResult Download(string fileName)
+{
+    var path = Path.Combine(
+        Directory.GetCurrentDirectory(),
+        "Storage",
+        fileName
+    );
+
+
+    if (!System.IO.File.Exists(path))
+    {
+        return NotFound();
+    }
+
+
+    var fileBytes = System.IO.File.ReadAllBytes(path);
+
+
+    return File(
+        fileBytes,
+        "application/octet-stream",
+        fileName
+    );
+}
+
 }

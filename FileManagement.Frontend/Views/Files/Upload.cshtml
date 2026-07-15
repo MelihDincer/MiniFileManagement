@@ -1,0 +1,45 @@
+<div class="container">
+
+    <div class="file-container">
+
+        <div class="file-card">
+
+
+            <div class="file-title">
+                📂 File Management
+            </div>
+
+
+            <form asp-action="Upload"
+                  method="post"
+                  enctype="multipart/form-data">
+
+
+                <div class="upload-box">
+
+                    <h5>
+                        Dosyanı seç
+                    </h5>
+
+
+                    <input 
+                        class="form-control mt-3"
+                        type="file"
+                        name="file" />
+
+                </div>
+
+
+                <button class="btn btn-primary upload-button">
+                    ⬆ Yükle
+                </button>
+
+
+            </form>
+
+
+        </div>
+
+    </div>
+
+</div>

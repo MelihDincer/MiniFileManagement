@@ -1,0 +1,90 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+    background: #f5f7fb;
+}
+
+
+.file-container {
+    max-width: 800px;
+    margin: 60px auto;
+}
+
+
+.file-card {
+    background: white;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.08);
+}
+
+
+.file-title {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+
+.upload-box {
+    border: 2px dashed #ced4da;
+    border-radius: 12px;
+    padding: 40px;
+    text-align: center;
+    transition: .3s;
+}
+
+
+.upload-box:hover {
+    border-color: #0d6efd;
+}
+
+
+.upload-button {
+
+    width:100%;
+    margin-top:20px;
+
+}
+
+
+.file-list {
+
+    margin-top:30px;
+
+}
+
+
+.file-item {
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    background:#fff;
+
+    padding:15px 20px;
+
+    border-radius:10px;
+
+    margin-bottom:10px;
+
+}

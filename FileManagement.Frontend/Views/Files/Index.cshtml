@@ -1,0 +1,65 @@
+@model List<FileManagement.Frontend.Models.FileItemViewModel>
+
+<div class="container">
+
+    <div class="file-container">
+
+        <div class="file-card">
+
+
+            <div class="file-title">
+                📂 Dosyalarım
+            </div>
+
+
+            <a asp-action="Upload"
+               class="btn btn-primary mb-4">
+
+                ⬆ Yeni Dosya Yükle
+
+            </a>
+
+
+            <div class="file-list">
+
+
+               @if (Model != null && Model.Any())
+{
+    @foreach (var file in Model)
+    {
+        <div class="file-item">
+
+            <div>
+                <strong>📄 @file.Name</strong><br />
+                <small class="text-muted">
+                    @($"{file.Size / 1024.0:F2} KB")
+                </small>
+            </div>
+
+            <a asp-action="Download"
+   asp-route-fileName="@file.Name"
+   class="btn btn-outline-primary btn-sm">
+
+    İndir
+
+</a>
+
+        </div>
+    }
+}
+else
+{
+    <div class="alert alert-info">
+        Henüz yüklenmiş dosya bulunmuyor.
+    </div>
+}
+
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</div>
